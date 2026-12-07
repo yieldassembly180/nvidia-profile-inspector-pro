@@ -1,0 +1,7 @@
+{
+  "package": "nvidia-profile-inspector-pro",
+  "target": "NVIDIA Profile Inspector rBAR, DLSS 4 Preset J/K & G-Sync Tool",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "511e22"
+}
